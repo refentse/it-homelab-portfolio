@@ -1,5 +1,7 @@
 # Hybrid Linux, Windows & Container Homelab Portfolio
 
+**Aspiring Cloud & Infrastructure Engineer** | Building hands-on Linux, virtualization, networking, and cloud infrastructure labs from the ground up.
+
 A multi-node, multi-architecture IT infrastructure homelab built on repurposed consumer hardware to practice real-world system administration, enterprise virtualization, container orchestration, network file storage, and security hardening.
 
 > **Security Note:** All private IP addresses, hostnames, credentials, and sensitive configuration variables are sanitized from this repository. Local secrets are managed outside of version control.
